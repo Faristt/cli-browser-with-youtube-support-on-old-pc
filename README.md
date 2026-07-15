@@ -1,4 +1,3 @@
-Markdown
 # Moyen Terminal Browser (XP Portable) 🌐📟
 
 **[ Platform: Windows XP ]** **[ Fun Factor: 100% ]** **[ Built By: Moyen ]**
@@ -33,21 +32,45 @@ Old versions of VLC on Windows XP usually trip over themselves and throw an erro
 
 ---
 
-## 🔧 Setup & Usage Guide
+## 🔧 Comprehensive Setup & Installation Guide
 
-### 1. Launch the Server (On Your Modern PC)
-Open a terminal window on your primary modern workstation and start the server script:
-```bash
+Follow these exact steps to get your cross-era multimedia pipeline running smoothly from scratch.
+
+### Step 1: Fire Up the Server Engine (Modern PC)
+1. Ensure your modern host workstation has **Python 3.10+** installed.
+2. Install the necessary system dependencies via your terminal:
+   ```bash
+   pip install opencv-python yt-dlp numpy
+Place server.py in your workspace directory and launch it:
+
+Bash
 python server.py
-2. Run the Client (On Windows XP)
-Make sure you drop your own portable VLC player binaries and portable Python runtime into the folder.
+The server is now listening on all interfaces at Port 9999 and running the HTTP broadcast pipeline on Port 8080.
 
-Double-click the run.bat file.
+Step 2: Download the Legacy Environment (For Windows XP)
+To keep the client side completely portable and modular without messing with system variables inside your Windows XP sandbox, download these two required dependency archives:
 
-Type in your Modern PC's local IP address when prompted (e.g., 192.168.56.1).
+Python 3.4 Runtime Framework:
+
+Download the legacy release installer/binaries directly from the official repository: Python 3.4.0rc2 Release
+
+Extract or install it into a localized folder named python34 inside your client directory.
+
+VLC Media Player (32-bit Architecture):
+
+Download the specific Windows XP compatible build archive from FilePuma: VLC Media Player 32-bit 2.2.8
+
+Extract the contents into a folder named vlc inside your client directory (ensure vlc.exe sits right inside this folder).
+
+Step 3: Launch the Sandbox Interface (Windows XP Machine/VM)
+Make sure your client.py and run.bat files are placed alongside your newly populated python34 and vlc folders.
+
+Double-click the run.bat file to kick off the custom bootloader.
+
+When prompted by the console console prompt, type in your Modern Host PC's local IP address (e.g., 192.168.56.1) and hit Enter.
 
 🕹️ Console Command Registry
-Once the terminal window lights up, you can type these commands directly into the prompt Console Command Prompt>:
+Once the terminal window lights up, you can type these commands directly into the prompt Console Command Prompt> to explore the web:
 
 [Type any word or phrase] - Instantly search for articles on the Wikipedia Knowledge Base.
 
@@ -60,8 +83,5 @@ youtube [your search] - Pull up the top matching video results from YouTube.
 next / prev - Scroll up or down through long text pages and image lists.
 
 exit - Safely close the program and disconnect.
-
-📄 License
-Distributed under the MIT License.
 
 Developed with absolute passion by the Moyen Software Foundation for retro computing enthusiasts everywhere! 💻🔥
